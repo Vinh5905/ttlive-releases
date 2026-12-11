@@ -11,15 +11,14 @@ Xem TikTok LIVE **sát live nhất** trên máy Mac: video phát bằng mpv (đ�
 | Máy Mac | Tải file |
 | --- | --- |
 | Apple Silicon (M1, M2, M3, M4…) | [ttlive_macos_apple-silicon.dmg](https://github.com/Vinh5905/ttlive-releases/releases/latest/download/ttlive_macos_apple-silicon.dmg) |
-| Intel | [ttlive_macos_intel.dmg](https://github.com/Vinh5905/ttlive-releases/releases/latest/download/ttlive_macos_intel.dmg) |
 
-Không biết máy loại nào: bấm  → Giới thiệu về máy Mac này. Dòng "Chip" ghi Apple M… là Apple Silicon, ghi Intel là Intel.
+Chỉ hỗ trợ Mac chip Apple (M1 trở lên); chưa có bản cho Mac Intel. Xem chip: bấm  → Giới thiệu về máy Mac này, dòng "Chip" phải ghi Apple M….
 
 Các bản cũ và ghi chú thay đổi: [Releases](https://github.com/Vinh5905/ttlive-releases/releases).
 
 ## Cần có
 
-- macOS 15 (Sequoia) trở lên.
+- Mac chip Apple (M1 trở lên), macOS 15 (Sequoia) trở lên.
 - [Google Chrome](https://www.google.com/chrome/), đã đăng nhập TikTok trong một profile nào đó.
 
 Không cần cài gì thêm: mpv đã có sẵn bên trong ttlive.
